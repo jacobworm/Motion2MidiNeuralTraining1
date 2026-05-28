@@ -1,0 +1,16 @@
+{
+    "extensions.ignoreRecommendations": true,
+    "C_Cpp.default.configurationProvider": "particle.particle-vscode-core",
+    "files.associations": {
+        "*.ino": "cpp"
+    },
+    "particle.targetPlatform": "p2",
+    "particle.firmwareVersion": "5.5.0",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 4,
+    "[python]": {
+        "editor.insertSpaces": false,
+        "editor.detectIndentation": false,
+        "editor.tabSize": 4
+    }
+}
